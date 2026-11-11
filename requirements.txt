@@ -1,0 +1,5 @@
+discord.py==2.4.0
+aiohttp==3.10.10
+aiosqlite==0.20.0
+audioop-lts==0.2.1; python_version >= "3.13"
+python-dotenv==1.0.1

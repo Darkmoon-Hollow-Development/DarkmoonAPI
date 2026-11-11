@@ -1,0 +1,7 @@
+# One blocked word or phrase per line. Changes take effect after the bot restarts.
+vro
+gyatt
+skibidi
+rizz
+fanum tax
+67
