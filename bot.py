@@ -5,6 +5,7 @@ from typing import Callable, Optional
 
 import aiohttp
 import discord
+from dotenv import load_dotenv
 from discord import app_commands
 
 from emberbot import (
@@ -36,6 +37,9 @@ logging.basicConfig(
     format="%(asctime)s %(levelname)s %(name)s: %(message)s",
 )
 log = logging.getLogger("emberbot")
+
+# Load settings from .env next to this file (Docker's env_file still takes priority).
+load_dotenv(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".env"))
 
 TOKEN = os.environ["DISCORD_TOKEN"]
 GUILD_ID = os.environ.get("DISCORD_GUILD_ID") or None
